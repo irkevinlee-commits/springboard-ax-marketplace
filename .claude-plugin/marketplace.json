@@ -1,0 +1,14 @@
+{
+  "name": "springboard",
+  "description": "스프링보드(딜보드 · dealboard.kr) AX보드 플러그인",
+  "owner": {
+    "name": "Springboard (dealboard.kr)"
+  },
+  "plugins": [
+    {
+      "name": "springboard-ax",
+      "source": "./plugins/springboard-ax",
+      "description": "IR 핵심 숫자 9칸 정리 · IR 셀프 점검 · 경영성과 릴리즈 초안"
+    }
+  ]
+}
